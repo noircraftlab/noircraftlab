@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Roman
 
-<!--
-**noircraftlab/noircraftlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build multilingual WordPress sites the way they should be built — carefully, by hand, with full accountability from code to deployment.
 
-Here are some ideas to get you started:
+**What I do**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Custom WordPress themes from scratch — no page builders, no bloat
+- Multilingual architecture with Polylang / WPML (EN · UK · RU)
+- Content & SEO built in from day one
+
+**How I work**
+
+One developer. Full ownership. AI-augmented workflow, everything finished by hand — clean code, editorial-grade content, predictable results.
+
+**Stack**
+
+`WordPress` · `PHP` · `HTML/CSS` · `JavaScript` · `Polylang` · `Rank Math` · `Git`
+
+---
+
+🔗 [noircraftlab.com](https://noircraftlab.com) — portfolio & services
+📂 [Findugo case study](https://noircraftlab.com/cases/findugo/) — multilingual editorial platform, rebuilt from scratch
+📬 hello@noircraftlab.com
+
+> *Public repositories are on the way — currently preparing production code for open-source release.*
