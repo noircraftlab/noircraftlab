@@ -22,4 +22,4 @@ One developer. Full ownership. AI-augmented workflow, everything finished by han
 📂 [Findugo case study](https://noircraftlab.com/cases/findugo/) — multilingual editorial platform, rebuilt from scratch
 📬 hello@noircraftlab.com
 
-> *Public repositories are on the way — currently preparing production code for open-source release.*
+[noircraftlab-theme](https://github.com/noircraftlab/noircraftlab-theme) — custom WordPress theme powering noircraftlab.com
